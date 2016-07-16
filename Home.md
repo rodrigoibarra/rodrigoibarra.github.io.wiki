@@ -1,1 +1,1 @@
-Welcome to the rodrigo-ibarra.com wiki!
+* [Reglas](https://github.com/rodrigoibarra/rodrigo-ibarra.com/wiki/Reglas)
