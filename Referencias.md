@@ -5,3 +5,4 @@ Un poquito de inspiración y referencias para el sitio.
 * [Oak](http://oak.is/)
 * [Trent Walton](http://trentwalton.com/)
 * [Dave Rupert](http://daverupert.com/about/)
+* [Viget](https://www.viget.com/articles)
