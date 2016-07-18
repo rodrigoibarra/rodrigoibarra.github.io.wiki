@@ -6,3 +6,4 @@ Un poquito de inspiración y referencias para el sitio.
 * [Trent Walton](http://trentwalton.com/)
 * [Dave Rupert](http://daverupert.com/about/)
 * [Viget](https://www.viget.com/articles)
+* [Typenugget](http://www.typenugget.com/)
