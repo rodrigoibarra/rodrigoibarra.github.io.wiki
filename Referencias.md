@@ -7,3 +7,5 @@ Un poquito de inspiración y referencias para el sitio.
 * [Dave Rupert](http://daverupert.com/about/)
 * [Viget](https://www.viget.com/articles)
 * [Typenugget](http://www.typenugget.com/)
+* [The Great Discontent](https://thegreatdiscontent.com/)
+* [Lagom](http://readlagom.com/)
